@@ -4,7 +4,7 @@ The number of dots to be specified depends on the printer model and the paper wi
 Here is a general indication.
 
 ## Thermal printer
-|Width|Dots|
+|Paper width|Dots|
 |----|----|
 |2-inch|384|
 |2-inch (Sanei SK1)|432|
@@ -12,6 +12,6 @@ Here is a general indication.
 |3-inch (BSC10)|512|
 |4-inch|832|
 ## Dot impact printer
-|Width|Dots|
+|Paper width|Dots|
 |----|----|
 |3-inch|210|
